@@ -1,0 +1,5 @@
+**/bin/
+**/obj/
+client/node_modules/
+server/wwwroot/
+.DS_Store
